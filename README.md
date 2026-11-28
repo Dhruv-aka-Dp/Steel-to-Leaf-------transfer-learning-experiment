@@ -499,8 +499,6 @@ the original checkpoint outputs by itself.
 | [PlantDoc evaluation](reports/plantdoc/plantdoc_external_evaluation_seed_42.md) | External evaluation metrics and per-class support |
 | [Results index](reports/README.md) | Navigation for reports and machine-readable outputs |
 | [Literature review](docs/literature_review.md) | Focused references on transfer, datasets, XAI, and CKA |
-| [Portfolio posting kit](docs/portfolio_posting_kit.md) | Consolidated posting copy, visuals index, and publication checklist |
-| [Social post draft](docs/social_post_draft.md) | Draft public post; not published |
 | [Data configuration](configs/data/datasets.yaml) | Dataset locations, expected formats, class counts, and intended roles |
 | [Baseline configuration](configs/experiments/ab_baseline.yaml) | A/B initialization, target training schedule, and output paths |
 | [Steel-transfer configuration](configs/experiments/steel_transfer.yaml) | C1/C2 source/target stages and training schedule |
@@ -515,8 +513,8 @@ the original checkpoint outputs by itself.
 | `scripts/` | Dataset audits, manifest construction, analysis, and report utilities |
 | `tests/` | Focused checks for data handling and project behavior |
 | `notebooks/` | Research exploration and analysis interface |
-| `reports/` | Human-readable findings, aggregate figures, and machine-readable metrics |
-| `docs/` | Research protocol, data notes, literature context, and posting material |
+| `reports/` | Findings, aggregate figures, and machine-readable metrics |
+| `docs/` | Research protocol, data notes, literature context |
 
 ### Complete per-class PlantVillage F1
 
@@ -648,20 +646,7 @@ Key sources include:
    Revisited,” *ICML*, 2019.
    [PMLR](https://proceedings.mlr.press/v97/kornblith19a.html)
 
-## Reuse, licensing, and media
 
-No open-source code license is granted. In the absence of a license, the code
-is all rights reserved; public visibility does not grant permission to reuse,
-modify, or redistribute it. NEU-CLS terms are unverified, PlantVillage terms
-must be checked against the applicable source, and the PlantDoc repository's
-license declaration does not independently clear every internet-sourced
-image.
-
-The aggregate plots in this README contain metrics or representations, not
-dataset photographs. Raw datasets, checkpoints, logs, processed manifests,
-and image-level Grad-CAM/SHAP/LIME or duplicate-review imagery are excluded
-pending rights review. Do not infer permission to redistribute dataset
-images from this code repository.
 
 ---
 
