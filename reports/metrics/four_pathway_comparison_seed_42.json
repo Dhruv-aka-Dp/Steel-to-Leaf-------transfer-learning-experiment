@@ -1,0 +1,113 @@
+{
+  "comparison": "A/B/C1/C2 PlantVillage target test performance",
+  "seed": 42,
+  "test_count": 10704,
+  "class_order": [
+    "Apple___Apple_scab",
+    "Apple___Black_rot",
+    "Apple___Cedar_apple_rust",
+    "Apple___healthy",
+    "Blueberry___healthy",
+    "Cherry_(including_sour)___Powdery_mildew",
+    "Cherry_(including_sour)___healthy",
+    "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+    "Corn_(maize)___Common_rust_",
+    "Corn_(maize)___Northern_Leaf_Blight",
+    "Corn_(maize)___healthy",
+    "Grape___Black_rot",
+    "Grape___Esca_(Black_Measles)",
+    "Grape___Leaf_blight_(Isariopsis_Leaf_Spot)",
+    "Grape___healthy",
+    "Orange___Haunglongbing_(Citrus_greening)",
+    "Peach___Bacterial_spot",
+    "Peach___healthy",
+    "Pepper,_bell___Bacterial_spot",
+    "Pepper,_bell___healthy",
+    "Potato___Early_blight",
+    "Potato___Late_blight",
+    "Potato___healthy",
+    "Raspberry___healthy",
+    "Soybean___healthy",
+    "Squash___Powdery_mildew",
+    "Strawberry___Leaf_scorch",
+    "Strawberry___healthy",
+    "Tomato___Bacterial_spot",
+    "Tomato___Early_blight",
+    "Tomato___Late_blight",
+    "Tomato___Leaf_Mold",
+    "Tomato___Septoria_leaf_spot",
+    "Tomato___Spider_mites Two-spotted_spider_mite",
+    "Tomato___Target_Spot",
+    "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+    "Tomato___Tomato_mosaic_virus",
+    "Tomato___healthy"
+  ],
+  "experiments": {
+    "A": {
+      "label": "A \u00b7 Random",
+      "initialization": "random",
+      "device": "mps",
+      "target_epochs_completed": 10,
+      "best_validation_macro_f1": 0.9031719181867942,
+      "best_validation_epoch": 7,
+      "test": {
+        "accuracy": 0.9423579970104634,
+        "balanced_accuracy": 0.9142103821214503,
+        "macro_precision": 0.9350609769020667,
+        "macro_recall": 0.9142103821214503,
+        "macro_f1": 0.916303999077781
+      }
+    },
+    "B": {
+      "label": "B \u00b7 ImageNet",
+      "initialization": "imagenet",
+      "device": "mps",
+      "target_epochs_completed": 10,
+      "best_validation_macro_f1": 0.9614609259312553,
+      "best_validation_epoch": 7,
+      "test": {
+        "accuracy": 0.9696375186846039,
+        "balanced_accuracy": 0.9573470732441799,
+        "macro_precision": 0.9652297624547024,
+        "macro_recall": 0.9573470732441799,
+        "macro_f1": 0.9594462322598833
+      }
+    },
+    "C1": {
+      "label": "C1 \u00b7 Random \u2192 Steel",
+      "initialization": "random",
+      "device": "mps",
+      "target_epochs_completed": 10,
+      "best_validation_macro_f1": 0.9458655852415921,
+      "best_validation_epoch": 9,
+      "test": {
+        "accuracy": 0.9571188340807175,
+        "balanced_accuracy": 0.9448015023700634,
+        "macro_precision": 0.9488126854397836,
+        "macro_recall": 0.9448015023700634,
+        "macro_f1": 0.9454601287871128
+      }
+    },
+    "C2": {
+      "label": "C2 \u00b7 ImageNet \u2192 Steel",
+      "initialization": "imagenet",
+      "device": "mps",
+      "target_epochs_completed": 10,
+      "best_validation_macro_f1": 0.9503172850697663,
+      "best_validation_epoch": 8,
+      "test": {
+        "accuracy": 0.9660874439461884,
+        "balanced_accuracy": 0.9520528839907377,
+        "macro_precision": 0.9570046181502396,
+        "macro_recall": 0.9520528839907377,
+        "macro_f1": 0.9493118963648771
+      }
+    }
+  },
+  "contrasts": {
+    "steel_effect_from_random_macro_f1_C1_minus_A": 0.02915612970933179,
+    "steel_effect_from_imagenet_macro_f1_C2_minus_B": -0.01013433589500623,
+    "imagenet_effect_without_steel_macro_f1_B_minus_A": 0.04314223318210231,
+    "imagenet_effect_with_steel_macro_f1_C2_minus_C1": 0.003851767577764287
+  }
+}

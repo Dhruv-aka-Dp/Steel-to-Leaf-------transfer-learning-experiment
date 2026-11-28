@@ -1,0 +1,31 @@
+{
+  "seed": 42,
+  "device": "mps",
+  "temperature_telemetry": "unavailable (powermetrics requires root)",
+  "manifest": "data/processed/plantvillage_manifest.csv",
+  "split": "test",
+  "class_count": 38,
+  "samples_per_class": 16,
+  "sample_count": 608,
+  "experiments": [
+    "A",
+    "B",
+    "C1",
+    "C2"
+  ],
+  "stages": [
+    "stem",
+    "layer1",
+    "layer2",
+    "layer3",
+    "layer4"
+  ],
+  "methods": [
+    "global average pooled stage features",
+    "linear CKA",
+    "activation magnitude",
+    "zero fraction",
+    "effective rank"
+  ],
+  "caveat": "Single-seed exploratory analysis on the original PlantVillage split; does not establish causal feature provenance."
+}

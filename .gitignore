@@ -1,0 +1,46 @@
+# Local Python environment and caches
+.venv/
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+
+# Local datasets and generated manifests
+data/raw/
+data/interim/
+data/processed/
+
+# Large, reproducible training artifacts
+checkpoints/
+experiments/checkpoints/
+experiments/logs/
+
+# Image-level explanations contain dataset images; keep them local until
+# dataset redistribution rights are confirmed.
+reports/interpretability/gradcam/
+reports/interpretability/shap/
+reports/interpretability/lime/
+reports/interpretability/archive/
+reports/metrics/near_duplicate_audit/*.png
+
+# Per-image records and audit manifests can expose source dataset paths.
+reports/metrics/near_duplicate_audit/
+reports/plantdoc/external_test_candidate_manifest.csv
+reports/plantdoc/exact_duplicate_groups.csv
+reports/plantdoc/phash_candidates*.csv
+reports/plantdoc/phash_failures.csv
+reports/plantdoc/unreadable_images.csv
+reports/plantdoc/plantdoc_external_predictions_seed_42.csv
+reports/interpretability/gradcam_heatmaps.csv
+reports/interpretability/gradcam_pairwise.csv
+reports/interpretability/lime_attributions.csv
+reports/interpretability/shap_attributions.csv
+reports/layerwise/per_image_activation_summary_seed_42.csv
+reports/layerwise/stratified_test_sample_seed_42.csv
+
+# Local build and test outputs
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/

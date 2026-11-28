@@ -1,0 +1,71 @@
+model:
+  architecture: resnet18
+  input_channels: 3
+
+source:
+  dataset: steel
+  classes: 6
+
+target:
+  dataset: plant
+  classes: all_38
+  number_of_classes: 38
+
+external_evaluation:
+  dataset: external
+  name: PlantDoc
+  enabled_after_audit: true
+  audit_status: complete
+  evaluation_status: complete_seed42
+  candidate_manifest: reports/plantdoc/external_test_candidate_manifest.csv
+  candidate_images: 114
+  mapped_target_classes: 15
+
+experiments:
+  A:
+    initialization: random
+    source_training: null
+    target_training: plant
+
+  B:
+    initialization: imagenet
+    source_training: null
+    target_training: plant
+
+  C1:
+    initialization: random
+    source_training: steel
+    target_training: plant
+
+  C2:
+    initialization: imagenet
+    source_training: steel
+    target_training: plant
+
+few_shot:
+  enabled: true
+  samples_per_class: [10, 25, 50, 100]
+  seed: 42
+  multiple_random_seeds: false
+  fixed_validation_and_test: true
+  sampling: nested_per_class
+  note: "Exploratory single-seed scope per user decision; not a variability estimate."
+
+evaluation:
+  primary_metrics:
+    - accuracy
+    - macro_precision
+    - macro_recall
+    - macro_f1
+  additional:
+    - per_class_metrics
+    - confusion_matrix
+    - crop_wise_performance
+    - disease_wise_performance
+
+analysis:
+  grad_cam: complete
+  layer_freezing: complete_seed42
+  cka: complete_seed42
+  layerwise_transfer: complete_seed42
+  plantdoc_external_evaluation: complete_seed42

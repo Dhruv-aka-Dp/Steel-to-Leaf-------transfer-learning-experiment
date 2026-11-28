@@ -1,0 +1,32 @@
+seed: 42
+architecture: resnet18
+image_size: 224
+batch_size: 64
+workers: 2
+source_epochs: 10
+target_epochs: 10
+learning_rate: 0.001
+weight_decay: 0.0001
+patience: 5
+minimum_delta: 0.0001
+
+steel:
+  manifest: data/processed/neu_cls_manifest.csv
+  classes: [Cr, In, PS, Pa, RS, Sc]
+
+plantvillage:
+  manifest: data/processed/plantvillage_manifest.csv
+  classes: all_38
+
+experiments:
+  C1:
+    initialization: random
+    pretrained: false
+  C2:
+    initialization: imagenet
+    pretrained: true
+
+output:
+  checkpoints: experiments/checkpoints
+  logs: experiments/logs
+  results: reports/metrics

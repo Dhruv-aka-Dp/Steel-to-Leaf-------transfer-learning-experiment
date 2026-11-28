@@ -1,0 +1,56 @@
+split,plantdoc_label,plantvillage_label,mapped,image_count,mapping_rationale
+test,Apple Scab Leaf,Apple___Apple_scab,True,10,Same named crop and disease.
+test,Apple leaf,,False,9,Disease and healthy status are unspecified.
+test,Apple rust leaf,Apple___Cedar_apple_rust,True,10,Apple rust category corresponds to the PlantVillage cedar-apple-rust label.
+test,Bell_pepper leaf,,False,8,Disease and healthy status are unspecified.
+test,Bell_pepper leaf spot,,False,9,Generic leaf spot does not establish PlantVillage's bacterial-spot diagnosis.
+test,Blueberry leaf,,False,11,Disease and healthy status are unspecified.
+test,Cherry leaf,,False,10,Disease and healthy status are unspecified.
+test,Corn Gray leaf spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,True,4,Same gray-leaf-spot category.
+test,Corn leaf blight,,False,12,Generic blight does not establish the Northern Leaf Blight subtype.
+test,Corn rust leaf,Corn_(maize)___Common_rust_,True,10,Same common-rust category.
+test,Peach leaf,,False,9,Disease and healthy status are unspecified.
+test,Potato leaf early blight,Potato___Early_blight,True,8,Same named crop and disease.
+test,Potato leaf late blight,Potato___Late_blight,True,8,Same named crop and disease.
+test,Raspberry leaf,,False,7,Disease and healthy status are unspecified.
+test,Soyabean leaf,,False,8,Disease and healthy status are unspecified; PlantVillage has only a healthy soybean label.
+test,Squash Powdery mildew leaf,Squash___Powdery_mildew,True,6,Same named crop and disease.
+test,Strawberry leaf,,False,8,Disease and healthy status are unspecified.
+test,Tomato Early blight leaf,Tomato___Early_blight,True,9,Same named crop and disease.
+test,Tomato Septoria leaf spot,Tomato___Septoria_leaf_spot,True,11,Same named crop and disease.
+test,Tomato leaf,,False,8,Disease and healthy status are unspecified.
+test,Tomato leaf bacterial spot,Tomato___Bacterial_spot,True,9,Same named crop and disease.
+test,Tomato leaf late blight,Tomato___Late_blight,True,10,Same named crop and disease.
+test,Tomato leaf mosaic virus,Tomato___Tomato_mosaic_virus,True,10,Same named crop and disease.
+test,Tomato leaf yellow virus,Tomato___Tomato_Yellow_Leaf_Curl_Virus,True,6,The PlantDoc yellow-virus label is interpreted as Tomato Yellow Leaf Curl Virus.
+test,Tomato mold leaf,Tomato___Leaf_Mold,True,6,Same named crop and disease.
+test,grape leaf,,False,12,Disease and healthy status are unspecified.
+test,grape leaf black rot,Grape___Black_rot,True,8,Same named crop and disease.
+train,Apple Scab Leaf,Apple___Apple_scab,True,83,Same named crop and disease.
+train,Apple leaf,,False,82,Disease and healthy status are unspecified.
+train,Apple rust leaf,Apple___Cedar_apple_rust,True,78,Apple rust category corresponds to the PlantVillage cedar-apple-rust label.
+train,Bell_pepper leaf,,False,53,Disease and healthy status are unspecified.
+train,Bell_pepper leaf spot,,False,62,Generic leaf spot does not establish PlantVillage's bacterial-spot diagnosis.
+train,Blueberry leaf,,False,104,Disease and healthy status are unspecified.
+train,Cherry leaf,,False,47,Disease and healthy status are unspecified.
+train,Corn Gray leaf spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,True,64,Same gray-leaf-spot category.
+train,Corn leaf blight,,False,179,Generic blight does not establish the Northern Leaf Blight subtype.
+train,Corn rust leaf,Corn_(maize)___Common_rust_,True,106,Same common-rust category.
+train,Peach leaf,,False,102,Disease and healthy status are unspecified.
+train,Potato leaf early blight,Potato___Early_blight,True,108,Same named crop and disease.
+train,Potato leaf late blight,Potato___Late_blight,True,97,Same named crop and disease.
+train,Raspberry leaf,,False,112,Disease and healthy status are unspecified.
+train,Soyabean leaf,,False,57,Disease and healthy status are unspecified; PlantVillage has only a healthy soybean label.
+train,Squash Powdery mildew leaf,Squash___Powdery_mildew,True,124,Same named crop and disease.
+train,Strawberry leaf,,False,88,Disease and healthy status are unspecified.
+train,Tomato Early blight leaf,Tomato___Early_blight,True,79,Same named crop and disease.
+train,Tomato Septoria leaf spot,Tomato___Septoria_leaf_spot,True,140,Same named crop and disease.
+train,Tomato leaf,,False,55,Disease and healthy status are unspecified.
+train,Tomato leaf bacterial spot,Tomato___Bacterial_spot,True,101,Same named crop and disease.
+train,Tomato leaf late blight,Tomato___Late_blight,True,101,Same named crop and disease.
+train,Tomato leaf mosaic virus,Tomato___Tomato_mosaic_virus,True,44,Same named crop and disease.
+train,Tomato leaf yellow virus,Tomato___Tomato_Yellow_Leaf_Curl_Virus,True,70,The PlantDoc yellow-virus label is interpreted as Tomato Yellow Leaf Curl Virus.
+train,Tomato mold leaf,Tomato___Leaf_Mold,True,85,Same named crop and disease.
+train,Tomato two spotted spider mites leaf,Tomato___Spider_mites Two-spotted_spider_mite,True,2,Same named pest category.
+train,grape leaf,,False,57,Disease and healthy status are unspecified.
+train,grape leaf black rot,Grape___Black_rot,True,56,Same named crop and disease.

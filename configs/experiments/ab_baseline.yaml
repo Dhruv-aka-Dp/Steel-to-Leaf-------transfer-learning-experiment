@@ -1,0 +1,31 @@
+seed: 42
+architecture: resnet18
+image_size: 224
+batch_size: 64
+workers: 2
+epochs: 10
+learning_rate: 0.001
+weight_decay: 0.0001
+patience: 5
+minimum_delta: 0.0001
+preprocessing:
+  imagenet_normalization: true
+
+experiments:
+  A:
+    initialization: random
+    pretrained: false
+  B:
+    initialization: imagenet
+    pretrained: true
+
+plantvillage:
+  manifest: data/processed/plantvillage_manifest.csv
+  train_split: train
+  validation_split: validation
+  test_split: test
+
+output:
+  checkpoints: experiments/checkpoints
+  logs: experiments/logs
+  results: reports/metrics

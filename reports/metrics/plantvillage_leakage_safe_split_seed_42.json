@@ -1,0 +1,37 @@
+{
+  "dataset": "PlantVillage",
+  "seed": 42,
+  "input_image_count": 54300,
+  "output_image_count": 53999,
+  "excluded_image_count": 301,
+  "input_split_counts": {
+    "test": 10704,
+    "train": 39207,
+    "validation": 4389
+  },
+  "output_split_counts": {
+    "test": 10702,
+    "train": 38944,
+    "validation": 4353
+  },
+  "excluded_split_counts": {
+    "test": 2,
+    "train": 263,
+    "validation": 36
+  },
+  "source_leaf_groups_crossing_test_before": 222,
+  "source_leaf_non_test_images_removed": 285,
+  "exact_duplicate_images_removed": 16,
+  "source_leaf_groups_crossing_partitions_after": 0,
+  "unique_sha256_count_after": 53999,
+  "class_count_after": 38,
+  "test_images_preserved_except_exact_duplicates": true,
+  "scope_note": "Removes non-test images sharing a manifest leaf_id with the published test split and exact SHA-256 duplicate copies. Perceptual-hash candidates are not automatically excluded and still require adjudication.",
+  "input_manifest": "data/processed/plantvillage_manifest.csv",
+  "input_manifest_sha256": "28d185917b1412e4a40a0f85e7abf633158ce2146cbbfc344b43d3ad428bbad2",
+  "output_manifest": "data/processed/plantvillage_manifest_leakage_safe_seed_42.csv",
+  "output_manifest_sha256": "782cd86e1411e98e64217473ef7814152d8bd9da8b8432b9468cceac385bb84e",
+  "exclusion_ledger": "data/processed/plantvillage_exclusions_leakage_safe_seed_42.csv",
+  "exclusion_ledger_sha256": "b7f515b171b0fccefa634ef3eb754693cd8f8e751d9ace34b7122110516b241f",
+  "status": "candidate_split_built; perceptual candidates not yet adjudicated"
+}

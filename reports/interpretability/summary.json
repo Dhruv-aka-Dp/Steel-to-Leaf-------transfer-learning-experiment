@@ -1,0 +1,21 @@
+{
+  "seed": 42,
+  "test_images_considered": 10704,
+  "representative_images": 24,
+  "shap_lime_images": 8,
+  "experiments": [
+    "A",
+    "B",
+    "C1",
+    "C2"
+  ],
+  "classes": 38,
+  "methods": [
+    "Grad-CAM layer4",
+    "SHAP GradientExplainer",
+    "LIME 50-superpixel 100-sample local explanation",
+    "linear CKA",
+    "parameter cosine similarity"
+  ],
+  "caveat": "Heatmaps and attributions explain model behavior for trained checkpoints; CKA and parameter similarity provide complementary evidence of representation transfer but do not prove source-domain feature provenance."
+}

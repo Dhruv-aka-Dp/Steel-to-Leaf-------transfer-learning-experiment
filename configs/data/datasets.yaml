@@ -1,0 +1,50 @@
+datasets:
+  steel:
+    name: NEU Surface Defect Database
+    version: NEU-CLS
+    source: https://faculty.neu.edu.cn/songkc/en/zdylm/263265/
+    local_path: data/raw/steel
+    image_mode: grayscale
+    original_resolution: [200, 200]
+    expected_total_images: 1800
+    number_of_classes: 6
+    classes: [RS, Pa, Cr, PS, In, Sc]
+    split_policy: pending_audit
+    license_status: unverified
+
+  plant:
+    name: PlantVillage
+    source: https://huggingface.co/datasets/mohanty/PlantVillage
+    local_path: data/raw/plantvillage
+    configuration: color
+    image_mode: RGB
+    expected_total_images: 54306
+    number_of_classes: 38
+    number_of_crop_species: 14
+    use_all_classes: true
+    preserve_published_test_split: true
+    validation_source: published_training_split_only
+    group_key: leaf_id
+    audit_group_metadata_coverage: true
+    preserve_natural_class_distribution: true
+    license_status: verify_before_redistribution
+
+  external:
+    name: PlantDoc
+    source: https://github.com/pratikkayal/PlantDoc-Dataset
+    paper: https://doi.org/10.1145/3371158.3371196
+    revision: 5467f6012d78d1c446145d5f582da6096f852ae8
+    local_path: data/raw/plantdoc/source
+    purpose: external_evaluation
+    documented_image_count: 2598
+    audited_image_count: 2572
+    folder_label_count: 28
+    label_mapping: configs/data/plantdoc_label_mapping.yaml
+    mapped_label_count: 16
+    duplicate_audit: complete_exact_and_perceptual
+    split_audit: complete_with_duplicate_test_exclusions
+    external_test_candidate_manifest: reports/plantdoc/external_test_candidate_manifest.csv
+    external_test_candidate_count: 114
+    external_test_target_class_count: 15
+    external_evaluation_status: complete_seed42
+    license_status: repository_declares_cc_by_4_0_individual_rights_unverified

@@ -1,0 +1,75 @@
+{
+  "datasets": [
+    {
+      "root": "data/raw/steel/images/Cr",
+      "exists": true,
+      "images": 300,
+      "classes": {
+        "__unclassified__": 300
+      },
+      "unreadable_images": [],
+      "duplicate_groups": [],
+      "digest_count": 300
+    },
+    {
+      "root": "data/raw/steel/images/In",
+      "exists": true,
+      "images": 300,
+      "classes": {
+        "__unclassified__": 300
+      },
+      "unreadable_images": [],
+      "duplicate_groups": [],
+      "digest_count": 300
+    },
+    {
+      "root": "data/raw/steel/images/PS",
+      "exists": true,
+      "images": 300,
+      "classes": {
+        "__unclassified__": 300
+      },
+      "unreadable_images": [],
+      "duplicate_groups": [],
+      "digest_count": 300
+    },
+    {
+      "root": "data/raw/steel/images/Pa",
+      "exists": true,
+      "images": 300,
+      "classes": {
+        "__unclassified__": 300
+      },
+      "unreadable_images": [],
+      "duplicate_groups": [
+        [
+          "data/raw/steel/images/Pa/Pa_101.bmp",
+          "data/raw/steel/images/Pa/Pa_105.bmp"
+        ]
+      ],
+      "digest_count": 299
+    },
+    {
+      "root": "data/raw/steel/images/RS",
+      "exists": true,
+      "images": 300,
+      "classes": {
+        "__unclassified__": 300
+      },
+      "unreadable_images": [],
+      "duplicate_groups": [],
+      "digest_count": 300
+    },
+    {
+      "root": "data/raw/steel/images/Sc",
+      "exists": true,
+      "images": 300,
+      "classes": {
+        "__unclassified__": 300
+      },
+      "unreadable_images": [],
+      "duplicate_groups": [],
+      "digest_count": 300
+    }
+  ]
+}

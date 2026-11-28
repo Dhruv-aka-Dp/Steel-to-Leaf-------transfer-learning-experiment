@@ -1,0 +1,30 @@
+seed: 42
+architecture: resnet18
+image_size: 224
+batch_size: 64
+workers: 2
+epochs: 10
+learning_rate: 0.001
+weight_decay: 0.0001
+patience: 5
+minimum_delta: 0.0001
+samples_per_class: [10, 25, 50, 100]
+sampling: nested_per_class
+validation_selection_metric: macro_f1
+preprocessing:
+  imagenet_normalization: true
+
+plantvillage:
+  manifest: data/processed/plantvillage_manifest.csv
+  train_split: train
+  validation_split: validation
+  test_split: test
+
+source_checkpoints:
+  C1: experiments/checkpoints/experiment_C1_steel_seed_42.pt
+  C2: experiments/checkpoints/experiment_C2_steel_seed_42.pt
+
+output:
+  checkpoints: experiments/checkpoints
+  results: reports/metrics
+  sample_manifest: data/processed/few_shot_sample_manifest_seed_42.csv

@@ -1,0 +1,22 @@
+{
+  "datasets": [
+    {
+      "root": "data/raw/plantvillage",
+      "exists": true,
+      "images": 0,
+      "classes": {},
+      "unreadable_images": [],
+      "duplicate_groups": [],
+      "digest_count": 0
+    },
+    {
+      "root": "data/raw/steel",
+      "exists": true,
+      "images": 0,
+      "classes": {},
+      "unreadable_images": [],
+      "duplicate_groups": [],
+      "digest_count": 0
+    }
+  ]
+}

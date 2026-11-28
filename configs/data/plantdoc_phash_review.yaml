@@ -1,0 +1,26 @@
+review_method: visual comparison of each non-exact pHash candidate
+reviewed_pairs:
+  - left_path: "data/raw/plantdoc/source/test/Apple leaf/apple-leaf-closeup-37636177.jpg"
+    right_path: "data/raw/plantvillage/color/Blueberry___healthy/bafd9520-a306-441b-8f0f-8fdd5ff0f3d3___RS_HL 2375.JPG"
+    decision: distinct
+    rationale: "Different leaf morphology, framing, and image content; pHash similarity is a false positive."
+  - left_path: "data/raw/plantdoc/source/test/Potato leaf early blight/earlyblightpotato.jpg"
+    right_path: "data/raw/plantdoc/source/train/Tomato Early blight leaf/earlyblightpotato.jpg"
+    decision: duplicate
+    rationale: "Same photograph; the PlantDoc copies have conflicting crop labels."
+  - left_path: "data/raw/plantdoc/source/test/Potato leaf late blight/5816740026_d42ef24413_Phytophthora-Infestans.jpg"
+    right_path: "data/raw/plantdoc/source/train/Tomato leaf late blight/tomato-late-blight-foliar-lesions_Scot-Nelson_CC-BY-SA-2.0.jpg"
+    decision: duplicate
+    rationale: "Same photograph at different resolutions; PlantDoc copies have conflicting crop labels."
+  - left_path: "data/raw/plantdoc/source/test/Tomato leaf bacterial spot/07.17.18-Common_Tomato_Diseases_Canker-258x300.jpg"
+    right_path: "data/raw/plantdoc/source/train/Tomato leaf bacterial spot/bacterial-canker3x2400-2ia1kgd.jpg"
+    decision: possible_duplicate
+    rationale: "Near-identical low-frequency appearance; conservative exclusion pending provenance confirmation."
+  - left_path: "data/raw/plantdoc/source/test/Tomato leaf late blight/18c.jpg"
+    right_path: "data/raw/plantdoc/source/train/Tomato leaf late blight/late_blight1.jpg"
+    decision: duplicate
+    rationale: "Same photograph at different resolutions."
+  - left_path: "data/raw/plantdoc/source/test/grape leaf/depositphotos_6898486-stock-photo-grape-leaves.jpg"
+    right_path: "data/raw/plantdoc/source/train/grape leaf/grape-leave-clipping-path-3817989.jpg"
+    decision: distinct
+    rationale: "Different grape leaves and source imagery despite similar isolated-leaf composition."

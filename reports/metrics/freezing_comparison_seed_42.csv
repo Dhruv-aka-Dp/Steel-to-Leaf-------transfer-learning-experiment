@@ -1,0 +1,13 @@
+experiment,variant,initialization,accuracy,balanced_accuracy,macro_f1,checkpoint
+A,full_finetune,random,0.9423579970104634,0.9142103821214503,0.916303999077781,experiments/checkpoints/experiment_A_seed_42.pt
+A,linear_probe,random,0.4874813153961136,0.33705210566869154,0.3034350677826779,experiments/checkpoints/freeze_A_linear_probe_seed_42.pt
+A,layer4,random,0.7412182361733931,0.6758070585907499,0.6795431128360633,experiments/checkpoints/freeze_A_layer4_seed_42.pt
+B,full_finetune,ImageNet,0.9696375186846039,0.9573470732441799,0.9594462322598833,experiments/checkpoints/experiment_B_seed_42.pt
+B,linear_probe,ImageNet,0.9334828101644245,0.9075261910556963,0.9156747086702234,experiments/checkpoints/freeze_B_linear_probe_seed_42.pt
+B,layer4,ImageNet,0.9739349775784754,0.9710577275916011,0.9670085758021559,experiments/checkpoints/freeze_B_layer4_seed_42.pt
+C1,full_finetune,NEU-CLS from random,0.9571188340807175,0.9448015023700634,0.9454601287871128,experiments/checkpoints/experiment_C1_seed_42.pt
+C1,linear_probe,NEU-CLS from random,0.4255418535127055,0.2946181558145763,0.274696136829566,experiments/checkpoints/freeze_C1_linear_probe_seed_42.pt
+C1,layer4,NEU-CLS from random,0.7364536621823617,0.6579480924796824,0.6544449971874666,experiments/checkpoints/freeze_C1_layer4_seed_42.pt
+C2,full_finetune,NEU-CLS from ImageNet,0.9660874439461884,0.9520528839907377,0.9493118963648771,experiments/checkpoints/experiment_C2_seed_42.pt
+C2,linear_probe,NEU-CLS from ImageNet,0.43796711509715996,0.31314217158884977,0.2975821652635568,experiments/checkpoints/freeze_C2_linear_probe_seed_42.pt
+C2,layer4,NEU-CLS from ImageNet,0.9134902840059791,0.8897840363549832,0.8793477561554244,experiments/checkpoints/freeze_C2_layer4_seed_42.pt

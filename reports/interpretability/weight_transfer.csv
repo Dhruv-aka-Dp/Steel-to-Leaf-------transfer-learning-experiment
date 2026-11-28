@@ -1,0 +1,3 @@
+target,source,mean_parameter_cosine,parameter_tensors_compared
+C1,C1_STEEL,0.4961780234798789,100
+C2,C2_STEEL,0.7053185193613172,100

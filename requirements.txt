@@ -1,0 +1,18 @@
+# Training, evaluation, and dataset audits
+numpy==2.5.5
+Pillow==13.0.0
+PyYAML==6.0.4
+scikit-learn==1.9.1
+scipy==1.18.1
+torch==2.15.0
+torchvision==0.29.2
+tqdm==4.70.1
+
+# Plots and selected explanation analyses
+matplotlib==3.11.2
+opencv-python==5.1.0.95
+lime==0.2.0.1
+shap==0.54.1
+
+# Tests
+pytest==9.2.0
